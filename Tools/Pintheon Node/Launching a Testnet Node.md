@@ -10,7 +10,7 @@ altitude: 0.0000
 &nbsp;
 
 ## Video Walkthrough
-<iframe width="560" height="315" src="https://www.youtube.com/embed/IziyOZwwxlc" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="/.vitepress/_resources/LaunchPintheon.mp4" frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 
 
@@ -29,31 +29,19 @@ SSL certificates are automatically generated and installed into your system trus
 
 <img src="/.vitepress/_resources/pintheon_launch_page_1.png" alt="pintheon_launch_page_1.png" width="539" height="320" class="jop-noMdConv">
 
-In order to launch your node, you must have a launch key and token. Click the 'Open Token Gen' button, and the Token Generation app will be opened in a new tab.
+In order to launch your node, you must have a launch key and token. These are generated on the (Heavymeta Portal)[https://heavymeta.art]
 
 * * *
 
 ## Launch Token Generator
 
+<img src="/.vitepress/_resources/enable_stellar.png" alt="enable_stellar.png" width="549" height="278" class="jop-noMdConv">
+
+When logged into the Heavymeta Portal, navigate to the /launch page.  Stellar Network must be enabled to generate Pintheon credentials.
+
 <img src="/.vitepress/_resources/pintheon_token_gen1.png" alt="pintheon_token_gen1.png" width="549" height="278" class="jop-noMdConv">
 
-Enter a valid email address, and then click the launch button.
-
-* * *
-
-## Fund the node
-
-<img src="/.vitepress/_resources/fund_node.png" alt="fund_node.png" width="407" height="515">
-
-You'll be presented with a prompt to fund the new node using XLM.
-
-* * *
-
-## Copy Launch Token from UI
-
-<img src="/.vitepress/_resources/launch_token_gen2.png" alt="launch_token_gen2.png" width="544" height="270" class="jop-noMdConv">
-
-Once node is funded, a token will be generated, which can be copied to the clipboard.
+With Stellar Network enabled, you'll now be able to generate the Launch token and Launch key.  Copy the generated to ken from the portal into the launch token field for your Pintheon node.
 
 * * *
 

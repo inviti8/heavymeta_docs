@@ -23,20 +23,10 @@ Metavinci is only available for Cooperative members.  If you are a member of any
 
 ### Windows Installation
 
-1. **Download the following files from the latest release**:
-   - `metavinci-x.x.x.msi` (the installer)
-   - `install-win-metavinci-cert.ps1` (certificate installation script)
-   - `heavymeta-code-sign.cer` (code signing certificate)
-
-2. **Install the Certificate (one-time setup)**:
-   - Right-click on `install-win-metavinci-cert.ps1` and select "Run with PowerShell"
-   - When prompted, confirm running the script
-   - The script will automatically install the certificate to the Trusted Publishers store
-
-3. **Run the Installer**:
-   - Double-click `metavinci-x.x.x.msi`
-   - Follow the installation wizard
-   - The application will be available in the Start Menu and as a Desktop shortcut
+**Run the Installer**:
+- Double-click `metavinci-x.x.x.msi`
+- Follow the installation wizard
+- The application will be available in the Start Menu and as a Desktop shortcut
 
 ### Linux Installation
 ```bash
@@ -66,7 +56,7 @@ After installation the program icon will be available in the apps menu of your s
 ## Installing Pintheon
 <img src="/.vitepress/_resources/metavinci_install_pintheon.png" alt="metavinci_install_pintheon.png" width="545" height="213" class="jop-noMdConv">
 
-After hvym is installed, you will now have ability to install Pintheon. ==Make sure that docker is running when trying to install Pintheon, if it isn't installation will fail.==  Installation could take a quite a while due to the Pintheon Image size.
+Run metavinci **(Run as Administrator on Windows)**, go to Tools > Installations, Install Pintheon. Pintheon will now be installed. **Make sure that docker is running when trying to install Pintheon, if it isn't installation will fail.**  Installation could take a quite a while due to the Pintheon Image size.
 * * *
 ## Running Pintheon
 <img src="/.vitepress/_resources/start_pintheon.png" alt="start_pintheon.png" width="542" height="206" class="jop-noMdConv">
