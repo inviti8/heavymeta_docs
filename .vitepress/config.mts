@@ -118,7 +118,7 @@ export default defineConfig({
       { text: '🏯 HOME', link: '/' },
       { text: '📜 ABOUT', link: '/Tools/Introduction' },
       { text: '🪁 PINTHEON', link: '/Tools/Pintheon Node/Vision' },
-      { text: '📓 HEAVYMETA PRESS', link: '/Tools/Press/Heavymeta Press' },
+      { text: '🦋 ANDROMICA', link: '/Tools/Andromica/Andromica' },
       { text: '🤓 TUTORIALS', link: '/Tools/Tutorials/List' },
       { text: '🛠️ DEVELOPERS', link: '/Tools/Roadmap/Development' }
     ],
@@ -164,13 +164,13 @@ export default defineConfig({
         ]
       },
       {
-      text: '📓 Heavymeta Press',
+      text: '🦋 Andromica',
       collapsed: true,
         items: [
-          { text: '😎 Introduction', link: '/Tools/Press/Heavymeta Press' },
-          { text: '📥 Installation', link: '/Tools/Press/Installation' },
-          { text: '🏃🏻 Running Press', link: '/Tools/Press/Running Press' },
-          { text: '⚙️ Settings', link: '/Tools/Press/Settings' }
+          { text: '😎 Introduction', link: '/Tools/Andromica/Andromica' },
+          { text: '📥 Installation', link: '/Tools/Andromica/Installation' },
+          { text: '🏃🏻 Running Andromica', link: '/Tools/Andromica/Running Andromica' },
+          { text: '⚙️ Settings', link: '/Tools/Andromica/Settings' }
         ]
       },
       {
