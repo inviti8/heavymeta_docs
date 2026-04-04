@@ -119,6 +119,7 @@ export default defineConfig({
       { text: '📜 ABOUT', link: '/Tools/Introduction' },
       { text: '🪁 PINTHEON', link: '/Tools/Pintheon Node/Vision' },
       { text: '🦋 ANDROMICA', link: '/Tools/Andromica/Andromica' },
+      { text: '🎡 PINWHEEL', link: '/Tools/Pinwheel/Overview' },
       { text: '🐇 WARREN', link: '/Tools/Warren/Overview' },
       { text: '🤓 TUTORIALS', link: '/Tools/Tutorials/List' },
       { text: '🛠️ DEVELOPERS', link: '/Tools/Roadmap/Development' }
@@ -163,6 +164,15 @@ export default defineConfig({
           ]
         }
         ]
+      },
+      {
+      text: '🎡 Pinwheel',
+      collapsed: true,
+      items: [
+        { text: '🔭 Overview', link: '/Tools/Pinwheel/Overview' },
+        { text: '🚀 Getting Started', link: '/Tools/Pinwheel/Getting Started' },
+        { text: '💰 Pinning Economics', link: '/Tools/Pinwheel/Pinning Economics' }
+      ]
       },
       {
       text: '🐇 Warren',
