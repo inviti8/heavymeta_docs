@@ -2,6 +2,8 @@
 title: Andromica
 ---
 
+<img src="/.vitepress/_resources/andromica_logo.svg" alt="andromica_logo.svg" width="199" height="199" class="jop-noMdConv">
+
 ## What is Andromica?
 
 Andromica is a privacy-first desktop application for creators who want to protect, distribute, and monetize their visual work without surrendering control to centralized platforms.

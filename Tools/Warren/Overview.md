@@ -2,6 +2,8 @@
 title: Warren Tunneling
 ---
 
+<img src="/.vitepress/_resources/warren_logo.png" alt="warren_logo.png" width="199" height="199" class="jop-noMdConv">
+
 ## What is Warren?
 
 Warren is Heavymeta's native tunneling service. It lets you securely expose local services on your machine to the internet through authenticated, encrypted tunnels -- no third-party tunnel providers required.
