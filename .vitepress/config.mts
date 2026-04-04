@@ -41,12 +41,12 @@ export default defineConfig({
     }
   },
   head: [
-    ['link', { 
+    ['link', {
       rel: 'icon',
-      type: 'image/x-icon',
-      href: process.env.NODE_ENV === 'production' 
-        ? '/favicon.ico' 
-        : '/.vitepress/_resources/favicon.ico' 
+      type: 'image/png',
+      href: process.env.NODE_ENV === 'production'
+        ? '/favicon.png'
+        : '/.vitepress/_resources/logo.png'
     }],
     ['meta', { name: 'author', content: 'Heavymeta' }],
     ['meta', { 
