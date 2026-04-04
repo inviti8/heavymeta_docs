@@ -1,17 +1,26 @@
 # HEAVYMETA
 
-> Heavymeta is a copperative focused on Digital Sovereignty, it provides tools for artists and creators that help them to both protect their IP and at the same time flourish.
+> Heavymeta is a creative cooperative (Colorado Limited Cooperative Association) focused on digital sovereignty. It provides open-source tools for artists and creators to protect, own, distribute, and monetize their work without surrendering control to centralized platforms.
 
 Important notes:
 
-- Heavymeta is a work in progress and is not yet ready for production use.
-- Heavymeta is not a one-size-fits-all solution, it is designed to be used in a variety of ways and is not limited to a single use case.
+- Heavymeta is currently on testnet and is not yet ready for production use.
+- Members are co-owners of the cooperative, not users of a product.
+
+## Tools
+
+- **Pintheon** — Self-hosted IPFS storage node with Stellar blockchain integration for file tokenization and verifiable provenance.
+- **Andromica** — Privacy-first desktop app for gallery creation, AI-resistant content protection (Digital Aposematism), encrypted subscriber distribution.
+- **Warren** — Native Stellar-authenticated tunneling service for exposing local services to the internet with end-to-end encryption.
+- **Metavinci** — Core desktop daemon tying Pintheon, Warren, Andromica, and wallet management together.
 
 ## Docs
 
-- [Heavymeta About](https://heavymeta.art/home/Tools/Introduction.html): A brief overview of HEAVYMETA's vsion
-- [Heavymeta Pintheon](https://heavymeta.art/home/Tools/Pintheon%20Node/Pintheon.html): Brief description of Pintheon Gateway Storage solution.
+- [About the Cooperative](https://heavymeta.art/home/Tools/Introduction.html): Overview of Heavymeta's cooperative structure and tools.
+- [Pintheon Vision](https://heavymeta.art/home/Tools/Pintheon%20Node/Vision.html): Self-hosted decentralized storage for creators.
+- [Andromica](https://heavymeta.art/home/Tools/Andromica/Andromica.html): Privacy-first content creation and distribution.
+- [Warren Tunneling](https://heavymeta.art/home/Tools/Warren/Overview.html): Native authenticated tunneling service.
 
-## Examples
+## Tutorials
 
-- [Tutorials](https://heavymeta.art/home/Tools/Tutorials/List.html): A growing list of tutorials for HEAVYMETA tools.
+- [Tutorials](https://heavymeta.art/home/Tools/Tutorials/List.html): Guides for deploying content with Heavymeta tools.

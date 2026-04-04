@@ -17,7 +17,7 @@ altitude: 0.0000
 
 ## Open Pintheon on localhost
 
-Once the Pintheon Container is up and running, it will be accessible by opening a browser to: https://127.0.01:9999/admin. To access it follow the instructions below.
+Once the Pintheon Container is up and running, it will be accessible by opening a browser to: https://127.0.0.1:9999/admin. To access it follow the instructions below.
 
 On first run, the ssl certificate will be saved on your system at the following locations:
 

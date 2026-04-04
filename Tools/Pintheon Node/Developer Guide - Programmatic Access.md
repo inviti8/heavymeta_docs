@@ -5,7 +5,7 @@ This guide will walk you through the process of programmatically interacting wit
 ## Prerequisites
 
 1. Python 3.8 or higher installed
-2. A running Pintheon node on your local machine (default port: 3000)
+2. A running Pintheon node on your local machine (default port: 9999, or 5000 in debug mode)
 3. `requests` library for HTTP requests
 
 ## Installation
@@ -40,7 +40,7 @@ For detailed instructions with screenshots, see the [Access Tokens documentation
 
 Once you have your access token, you can use it to authenticate your API requests to the Pintheon node. The token should be included in the `access_token` parameter of your requests.
 
-## Step 4: Upload a File Programmatically
+## Step 3: Upload a File Programmatically
 
 Now you can use the access token to upload files to your Pintheon node. The Pintheon node provides an API endpoint for file uploads that requires a valid access token.
 
@@ -124,7 +124,7 @@ except Exception as e:
 
 6. **Security**: Never expose your private key in client-side code. This example is for server-side use only.
 
-## Step 5: Retrieve File Information
+## Step 4: Retrieve File Information
 
 You can retrieve information about uploaded files using the Pintheon node's API. Here's how to get file information and access your uploaded files:
 

@@ -1,38 +1,26 @@
-It's extremely simple to deploy a static site using Heavymeta Press. This allows you to focus on creating quality content.
-
-* * *
-## Video Walkthrough
-<iframe width="560" height="315" src="https://www.youtube.com/embed/lr6UITyRfzY" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+It's simple to deploy a gallery to the internet using Andromica and Pintheon. This allows you to focus on creating quality content while your own infrastructure handles the distribution.
 
 * * *
 
 ### Prerequisites
 
 1.  [Metavinci](https://heavymeta.art/home/Tools/Pintheon%20Node/Installation.html)
-2.  [Heavymeta Press](https://heavymeta.art/home/Tools/Press/Installation.html)
+2.  [Andromica](/Tools/Andromica/Installation)
 3.  [Link a Collective Account](/Tools/Warren/Getting Started) (required for Warren tunneling)
-
-* * *
-
-### Site Files
-
-<img src="/.vitepress/_resources/4733385489629a2006be30ae34eab2be.png" alt="4733385489629a2006be30ae34eab2be.png" width="286" height="248" class="jop-noMdConv">
-
-Heavymeta Press only needs markdown files inside of a folder structure to generate a static site. See [documentation](https://heavymeta.art/home/Tools/Press/Running%20Press.html) to understand how to use it fully. For this tutorial, we will use this sample project to demonstrate how easy it is to deploy a site.
 
 * * *
 
 ### Create a Pintheon Access Token
 
-Press needs to communicate with your Pintheon node, to facilitate this you must create an access token for the app.
+Andromica needs to communicate with your Pintheon node. To facilitate this, you must create an access token.
 
 <img src="/.vitepress/_resources/cb396314d460a57c0682408f2d510a88.png" alt="cb396314d460a57c0682408f2d510a88.png" width="375" height="243" class="jop-noMdConv">
 
-Open Press, <ins>**Metavinci > Press > Run**</ins> Press. Navigate to your project folder to open the project.  Once Press opens navigate to the Settings, and copy the key from the '**25519 Pub**' field.
+Open Andromica and navigate to the Settings tab. Copy the key from the '**25519 Pub**' field.
 
 <img src="/.vitepress/_resources/4d142ddd5919dcd4581cef8ddb28a0ef.png" alt="4d142ddd5919dcd4581cef8ddb28a0ef.png" width="365" height="167" class="jop-noMdConv">
 
-Press the '**Add Access Token**' button to create a new Access token.
+In your Pintheon node, press the '**Add Access Token**' button to create a new Access token.
 
 <img src="/.vitepress/_resources/ea1082e39d8fb07fceca4127cbf6a76a.png" alt="ea1082e39d8fb07fceca4127cbf6a76a.png" width="333" height="264" class="jop-noMdConv">
 
@@ -40,11 +28,11 @@ Name the new token, and paste the copied key into the '**Stellar 25519 Public Ke
 
 <img src="/.vitepress/_resources/67cd279ef161fb1a357bb48ef0aee759.png" alt="67cd279ef161fb1a357bb48ef0aee759.png" width="312" height="256" class="jop-noMdConv">
 
-A new window will pop up with your Access Token.  Press the '**Copy**' button to copy it.  <ins>The Access Token only appears when created, and it is not saved</ins>.
+A new window will pop up with your Access Token. Press the '**Copy**' button to copy it. <ins>The Access Token only appears when created, and it is not saved</ins>.
 
 <img src="/.vitepress/_resources/16f5275248c28e0029cd80e1f8d73ffd.png" alt="16f5275248c28e0029cd80e1f8d73ffd.png" width="427" height="170" class="jop-noMdConv">
 
-Paste the Access Token into the Heavymeta Press '**Deployment Settings**', '**Access Token**' field.
+Paste the Access Token into the Andromica Settings, under the Pintheon **Access Token** field.
 
 * * *
 
@@ -56,32 +44,24 @@ To expose your Pintheon node to the internet, open a Warren tunnel:
 
 Warren will authenticate with your Collective Account and establish a secure tunnel to your node on port 9998. Once connected, copy the public endpoint URL from **Pintheon > Tunnel > Copy Endpoint URL** or **Warren > Copy Endpoint URL**.
 
-<img src="/.vitepress/_resources/68b144c749a593739d6df70149a1ea89.png" alt="68b144c749a593739d6df70149a1ea89.png" width="479" height="190" class="jop-noMdConv">
-
-Paste the Warren endpoint URL into the Heavymeta Press '**Deployment Settings**', '**Gateway URL**' field. <ins>Make sure there is no extra spaces, or characters pasted into the field.</ins>
+Paste the Warren endpoint URL into the Andromica Settings, under the Pintheon **Node URL** field. <ins>Make sure there are no extra spaces or characters pasted into the field.</ins>
 
 * * *
 
-### Deploy the Site
+### Deploy the Gallery
 
-<img src="/.vitepress/_resources/3fdd133e9dd1e3bad50eb72b8fea50cf.png" alt="3fdd133e9dd1e3bad50eb72b8fea50cf.png" width="414" height="165" class="jop-noMdConv">
+1. In Andromica, import your images and apply any desired protection (watermarks, aposematic scrambling, or encryption)
+2. Select a gallery template and customize the styling
+3. Deploy to your Pintheon node
 
-In the Heavymeta Press Menu Bar, choose **<ins>Deploy > Launch Deploy</ins>.** The program will first upload all media files in the project '\_resources' folder to the Pintheon node, storing the deployed link.  After all media has been deployed, the site is rendered using the deployed media links.
+Andromica will upload all media files to your Pintheon node via IPFS, then generate the gallery using the deployed media links.
 
-<img src="/.vitepress/_resources/ffb6fc2c4174ead71fcab9ef9471a79a.png" alt="ffb6fc2c4174ead71fcab9ef9471a79a.png" width="447" height="281" class="jop-noMdConv">
-
-On deployment completion, a browser will open to the deployed site.
-
-<img src="/.vitepress/_resources/fc83a318ef2a8eca27c195f138d8a74a.png" alt="fc83a318ef2a8eca27c195f138d8a74a.png" width="454" height="267" class="jop-noMdConv">
-
-The site is a fully functional multi-page site.
+Once deployment completes, your gallery is live at your Warren endpoint URL.
 
 <img src="/.vitepress/_resources/60bea2da8bb5b09cfd315609e45be0ee.png" alt="60bea2da8bb5b09cfd315609e45be0ee.png" width="483" height="293" class="jop-noMdConv">
 
-If you look in your Pintheon node you'll find that all the media files, and the index.html for the site are shown as uploaded to your node.
+If you look in your Pintheon node, you'll find that all the media files and the gallery are shown as uploaded.
 
-It's that easy to deploy and self host a fully functional website from your own hardware.
+It's that easy to deploy and self-host a fully functional gallery from your own hardware.
 
 For custom domain setup, see [Warren Custom Domains](/Tools/Warren/Custom Domains).
-
-&nbsp;

@@ -55,4 +55,4 @@ Both the public & private keys are displayed, along with the balance of testnet 
 
 <img src="/.vitepress/_resources/e2fe5375b611ca94c6a6ea89433166b1.png" alt="e2fe5375b611ca94c6a6ea89433166b1.png" width="616" height="302" class="jop-noMdConv">
 
-Paste your xBull Wallet Address, set the amount and press the transfer button. The testnet tokens will be sent to your xBull Wallet, and done.  That's how easy it is to use Lobstr for testing and development.
+Paste your xBull Wallet Address, set the amount and press the transfer button. The testnet tokens will be sent to your xBull Wallet, and done.  That's how easy it is to use xBull for testing and development.

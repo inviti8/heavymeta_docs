@@ -4,12 +4,12 @@ layout: home
 
 hero:
   name: "Heavymeta™"
-  text: "(testnet) Toolkit"
+  text: "Creative Cooperative"
   
   actions:
     - theme: brand
-      text: 'Pintheon Gateway Storage'
-      link: /Tools/Pintheon Node/Vision
+      text: 'About the Cooperative'
+      link: /Tools/Introduction
       class: with-icon
     - theme: brand
       text: 'Watch the video ▶️'
@@ -20,12 +20,12 @@ hero:
       link: /Tools/Pintheon Node/Developer Guide - Programmatic Access
 
 features:
-  - title: "🎨 Built by a Creative Collective for Uncompromised Creative Control"
-    details: Our AI-resistant platform ensures your digital sovereignty in the Web3 era. Focused on Open Web standards and protection of your digital content rights. Maintain your Creative Power with our distributed file storage solutions.
-  - title: 🚀 Deploy with Ease
-    details: Easily upload & Self Host content to your Pintheon node, via the web3 dapp, designed for open development.
-  - title: 🔐 Secure your Creations
-    details: Used to protect creative works, All files are cryptographically fingerprinted and stored on ipfs, this data can easily be tokenized and stored on the Stellar Ledger.
+  - title: "🎨 A Cooperative for Creators"
+    details: Heavymeta is a creative cooperative — a community of artists and creators organized around shared ownership, digital sovereignty, and uncompromised creative control. Members are co-owners, not users.
+  - title: 🛡️ Protect Your Work
+    details: Defend your content with AI-resistant aposematic protection, end-to-end encryption, and cryptographic provenance on the Stellar blockchain. Your creations stay yours.
+  - title: 🏠 Own Your Infrastructure
+    details: Self-host with Pintheon, tunnel with Warren, distribute with Andromica. Every tool is open source, runs on your hardware, and answers to the cooperative — not investors.
 ---
 
 <script setup>
@@ -89,13 +89,13 @@ onMounted(() => {
 	const material = new THREE.MeshMatcapMaterial();
 	const matcapTexture = new THREE.TextureLoader().load(basePath + 'matcap_logo.png');
 	material.matcap = matcapTexture;
-  material.color.setHex(0xdba2cc);
+  material.color.setHex(0xb89ad4);
 
 	var grad_mat = new THREE.ShaderMaterial({
     uniforms: {
         u_time: { value: 0.0 },
-        color1: { value: new THREE.Color(0x7FD4B8) }, // #4ED8A7
-        color2: { value: new THREE.Color(0xE895AA) },  // #CF5270
+        color1: { value: new THREE.Color(0x9f7ac1) }, // #9f7ac1 — muted purple
+        color2: { value: new THREE.Color(0x7a48a9) },  // #7a48a9 — deep purple
         worldMinY: { value: 0 },  // Will be set after model is loaded
         worldHeight: { value: 1 } // Will be set after model is loaded
     },

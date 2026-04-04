@@ -17,7 +17,7 @@ export default defineConfig({
     /^\/\w+\/\w+\.md/,
   ],
   title: "Heavymeta™",
-  description: "Documentation for the Heavymeta Tool Set.",
+  description: "Documentation for the Heavymeta Creative Cooperative.",
   
   // Sitemap configuration
   sitemap: {
@@ -60,11 +60,11 @@ export default defineConfig({
     ['meta', { property: 'og:url', content: 'https://heavymeta.art/' }],
     ['meta', { 
       property: 'og:title', 
-      content: 'Heavymeta™ - Documentation for the Heavymeta Tool Set' 
+      content: 'Heavymeta™ - Creative Cooperative for Digital Sovereignty' 
     }],
     ['meta', { 
       property: 'og:description', 
-      content: 'Comprehensive documentation for the Heavymeta Tool Set including Pintheon Node, Press, and development tools.' 
+      content: 'Documentation for the Heavymeta Creative Cooperative — Pintheon, Andromica, Warren, and tools for digital sovereignty.' 
     }],
     ['meta', { 
       property: 'og:image', 
@@ -76,11 +76,11 @@ export default defineConfig({
     ['meta', { property: 'twitter:url', content: 'https://heavymeta.art/' }],
     ['meta', { 
       property: 'twitter:title', 
-      content: 'Heavymeta™ - Documentation for the Heavymeta Tool Set' 
+      content: 'Heavymeta™ - Creative Cooperative for Digital Sovereignty' 
     }],
     ['meta', { 
       property: 'twitter:description', 
-      content: 'Comprehensive documentation for the Heavymeta Tool Set including Pintheon Node, Press, and development tools.' 
+      content: 'Documentation for the Heavymeta Creative Cooperative — Pintheon, Andromica, Warren, and tools for digital sovereignty.' 
     }],
     ['meta', { 
       property: 'twitter:image', 
@@ -149,7 +149,7 @@ export default defineConfig({
           collapsed: true,
           items: [
             { text: 'Deploy VitePress with Pintheon', link: '/Tools/Tutorials/Deploy Vitepress with Pintheon' },
-            { text: 'Deploy with Heavymeta Press', link: '/Tools/Tutorials/Deploy with HVYM Press' },
+            { text: 'Deploy with Andromica', link: '/Tools/Tutorials/Deploy with HVYM Press' },
             { text: 'The Easy way to test with xBull Wallet', link: '/Tools/Tutorials/The Easy way to test with xBull Wallet' },
             { text: 'The Easy way to test with Lobstr Wallet', link: '/Tools/Tutorials/The Easy way to test with Lobstr Wallet' }
           ]

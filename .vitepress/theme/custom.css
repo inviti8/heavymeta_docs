@@ -1,40 +1,40 @@
 /* .vitepress/theme/custom.css */
 :root {
-  --vp-c-brand-1: #cf5270;
-  --vp-c-brand-2: #cf5270;
-  --vp-c-brand-3: #31b09c;
+  --vp-c-brand-1: #7a48a9;
+  --vp-c-brand-2: #7a48a9;
+  --vp-c-brand-3: #9f7ac1;
 
-  --vp-c-border: #c2c2c4;
-  --vp-c-divider: #31b09c;
-  --vp-c-gutter: #31b09c;
+  --vp-c-border: #cccccc;
+  --vp-c-divider: #9f7ac1;
+  --vp-c-gutter: #9f7ac1;
 
-  --vp-c-bg: #afe8c5;
-  --vp-c-bg-alt: #cfb9bf;
-  --vp-c-bg-elv: #cfb9bf;
-  --vp-c-bg-soft: #cfb9bf;
+  --vp-c-bg: #efeff4;
+  --vp-c-bg-alt: #e4e4ea;
+  --vp-c-bg-elv: #ffffff;
+  --vp-c-bg-soft: #ffffff;
 
-  --vp-c-text-1: rgba(60, 60, 67);
-  --vp-c-text-2: rgba(60, 60, 67, 0.78);
-  --vp-c-text-3: rgba(60, 60, 67, 0.56);
+  --vp-c-text-1: rgba(31, 31, 33);
+  --vp-c-text-2: rgba(31, 31, 33, 0.78);
+  --vp-c-text-3: rgba(31, 31, 33, 0.56);
 }
 
 .dark {
-  --vp-c-brand-1: #cf5270;
-  --vp-c-brand-2: #cf5270;
-  --vp-c-brand-3: #31b09c;
+  --vp-c-brand-1: #9f7ac1;
+  --vp-c-brand-2: #9f7ac1;
+  --vp-c-brand-3: #7a48a9;
 
-  --vp-c-border: #c2c2c4;
-  --vp-c-divider: #0b2823;
-  --vp-c-gutter: #0b2823;
-  
-  --vp-c-bg: #080d0c;
-  --vp-c-bg-alt: #161618;
-  --vp-c-bg-elv: #202127;
-  --vp-c-bg-soft: #202127;
+  --vp-c-border: #3a3a3a;
+  --vp-c-divider: #1a1a2e;
+  --vp-c-gutter: #1a1a2e;
 
-  --vp-c-text-1: rgba(175, 232, 197, 0.86);
-  --vp-c-text-2: rgba(175, 232, 197, 0.6);
-  --vp-c-text-3: rgba(207, 82, 112, 0.38);
+  --vp-c-bg: #0d0d0d;
+  --vp-c-bg-alt: #1a1a1a;
+  --vp-c-bg-elv: #242424;
+  --vp-c-bg-soft: #242424;
+
+  --vp-c-text-1: rgba(255, 255, 255, 0.86);
+  --vp-c-text-2: rgba(255, 255, 255, 0.6);
+  --vp-c-text-3: rgba(159, 122, 193, 0.38);
 }
 
 /* .vitepress/theme/custom.css */
@@ -58,7 +58,7 @@
     top: -200px;
     align-items: flex-start;
   }
-  
+
   .three_js canvas {
     max-height: 100%;
     width: auto !important;
