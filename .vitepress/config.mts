@@ -119,6 +119,7 @@ export default defineConfig({
       { text: '📜 ABOUT', link: '/Tools/Introduction' },
       { text: '🪁 PINTHEON', link: '/Tools/Pintheon Node/Vision' },
       { text: '🦋 ANDROMICA', link: '/Tools/Andromica/Andromica' },
+      { text: '🐇 WARREN', link: '/Tools/Warren/Overview' },
       { text: '🤓 TUTORIALS', link: '/Tools/Tutorials/List' },
       { text: '🛠️ DEVELOPERS', link: '/Tools/Roadmap/Development' }
     ],
@@ -162,6 +163,17 @@ export default defineConfig({
           ]
         }
         ]
+      },
+      {
+      text: '🐇 Warren',
+      collapsed: true,
+      items: [
+        { text: '🔭 Overview', link: '/Tools/Warren/Overview' },
+        { text: '🚀 Getting Started', link: '/Tools/Warren/Getting Started' },
+        { text: '🔗 Managing Tunnels', link: '/Tools/Warren/Managing Tunnels' },
+        { text: '🌐 Custom Domains', link: '/Tools/Warren/Custom Domains' },
+        { text: '⚙️ Settings', link: '/Tools/Warren/Settings' }
+      ]
       },
       {
       text: '🦋 Andromica',

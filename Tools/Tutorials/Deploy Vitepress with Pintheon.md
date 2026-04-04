@@ -1,4 +1,4 @@
-VitePress is a popular static site generation library, especially for technical documentation.  With Pintheon, it's easy to deploy you VitePress docs to the internet.
+VitePress is a popular static site generation library, especially for technical documentation.  With Pintheon, it's easy to deploy you VitePress docs to the internet.
 
 * * *
 
@@ -15,7 +15,7 @@ VitePress is a popular static site generation library, especially for technical 
     
 - [Install Metavinci](https://heavymeta.art/home/Tools/Pintheon%20Node/Installation.html)
     
-- [Open a Pinggy Account](https://pinggy.io/)
+- [Link a Collective Account](/Tools/Warren/Getting Started) (required for Warren tunneling)
     
 - Install these packages:
     
@@ -239,44 +239,21 @@ The site is now served on: https://127.0.0.1:9998/home/
 
 * * *
 
-&nbsp;
-
-<img src="/.vitepress/_resources/3519a9a378d86085e7fe0f6f39b2fed7.png" alt="3519a9a378d86085e7fe0f6f39b2fed7.png" width="492" height="352" class="jop-noMdConv">
-
-Log into your pinggy acccount, and copy your token.
-
-* * *
-
-  
-<img src="/.vitepress/_resources/1a24e5fde23fe7baf12eafea7c7f28fe.png" alt="1a24e5fde23fe7baf12eafea7c7f28fe.png" width="289" height="140" class="jop-noMdConv"><img src="/.vitepress/_resources/35d13d2f8e8e33f63645fc3d7465aadf.png" alt="35d13d2f8e8e33f63645fc3d7465aadf.png" width="240" height="201" class="jop-noMdConv">
-
-Set your Pinggy token in Metavinci.
-
-* * *
-
-&nbsp;
-
-<img src="/.vitepress/_resources/65df0a6a59cfdeffdebc332e76839280.png" alt="65df0a6a59cfdeffdebc332e76839280.png" width="335" height="192" class="jop-noMdConv">
-
-By default metavinci assumes tunnels will use pinggy pro, if you want to use pinggy free, you must set it in metavinci.
-
-* * *
-
 ###### Serving your site to the Internet
 
-<img src="/.vitepress/_resources/2d184283b6ca2997743348d40b8f6da8.png" alt="2d184283b6ca2997743348d40b8f6da8.png" width="353" height="206" class="jop-noMdConv">
+Now we need to open a tunnel so the site is accessible on the internet. Warren is Heavymeta's native tunneling service and is the recommended way to expose your Pintheon node.
 
-Open a tunnel with metavinci
+1. Navigate to **Pintheon > Tunnel > Connect Pintheon Tunnel**
 
-* * *
+Warren will authenticate with your Collective Account and establish a secure tunnel to your node on port 9998.
 
-&nbsp;
+Once connected, you can copy the public endpoint URL from **Pintheon > Tunnel > Copy Endpoint URL** or **Warren > Copy Endpoint URL**.
 
-<img src="/.vitepress/_resources/2d58e9ae0b3325b000d1f1199ea9538a.png" alt="2d58e9ae0b3325b000d1f1199ea9538a.png" width="521" height="281" class="jop-noMdConv">
+Open the endpoint URL in a browser, and your VitePress site will be served at `/home/` on your public tunnel URL.
 
-The Pinggy terminal will popup, and showing the links to where you site is being served on the internet.
+That's it! You now have a custom website served to the web, directly from your computer -- with no third-party tunnel provider required.
 
-That's it!  You now have a custom website served to the web, directly from your computer.
+For custom domain setup, see [Warren Custom Domains](/Tools/Warren/Custom Domains).
 
 * * *
 
