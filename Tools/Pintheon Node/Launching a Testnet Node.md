@@ -15,53 +15,13 @@ altitude: 0.0000
 
 
 
-## Open Pintheon on localhost
+## Open Pintheon
 
-Once the Pintheon Container is up and running, it will be accessible by opening a browser to: https://127.0.0.1:9999/admin. To access it follow the instructions below.
+Once the Pintheon container is up and running, it will be accessible at: https://local.pintheon.com:9999/admin
 
-On first run, the ssl certificate will be saved on your system at the following locations:
+SSL certificates are automatically generated and installed into your system trust store by Metavinci during Pintheon setup (using mkcert). The local domain `local.pintheon.com` is also added to your hosts file automatically. No manual certificate or browser configuration is needed.
 
-
-- Windows: `C:/Users/<username>/pintheon_data/ssl/pintheon-rootCa.crt`
-- MacOS: `/Users/<username>/pintheon_data/ssl/pintheon-rootCa.crt`
-- Linux: `/home/<username>/pintheon_data/ssl/pintheon-rootCa.crt`
-
-## Installing the SSL Certificate
-
-### Google Chrome/Chromium
-1. Open Chrome and go to `chrome://settings/certificates`
-2. Select the "Authorities" tab
-3. Click "Import" and navigate to your certificate file:
-   - Windows: `C:/Users/<username>/pintheon_data/ssl/pintheon-rootCa.crt`
-   - MacOS: `/Users/<username>/pintheon_data/ssl/pintheon-rootCa.crt`
-   - Linux: `/home/<username>/pintheon_data/ssl/pintheon-rootCa.crt`
-4. Check "Trust this certificate for identifying websites"
-5. Click "OK" and restart Chrome
-
-### Mozilla Firefox
-1. Open Firefox and go to `about:preferences#privacy`
-2. Scroll down and click "View Certificates"
-3. Go to the "Authorities" tab
-4. Click "Import..." and select your certificate file
-5. Check "Trust this CA to identify websites"
-6. Click "OK" and restart Firefox
-
-### Microsoft Edge
-1. Open Edge and go to `edge://settings/privacy`
-2. Click on "Manage certificates"
-3. Go to the "Authorities" tab
-4. Click "Import" and select your certificate file
-5. Check "Trust this certificate for identifying websites"
-6. Click "OK" and restart Edge
-
-### Safari (MacOS only)
-1. Open Keychain Access (Applications > Utilities > Keychain Access)
-2. Select "System" keychain
-3. Go to File > Import Items...
-4. Select your certificate file
-5. Double-click the imported certificate
-6. Expand "Trust" and set "When using this certificate" to "Always Trust"
-7. Close the window, enter your password, and restart Safari
+> If the hosts file update fails (rare), Metavinci will prompt you to manually add `127.0.0.1 local.pintheon.com` to your system hosts file.
 
 * * *
 
