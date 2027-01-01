@@ -38,7 +38,7 @@ You can map a custom domain to your Pintheon tunnel through Warren:
 
 1. Navigate to **Warren > Custom Domains > Add Domain...**
 2. Enter your custom domain
-3. Configure a CNAME record with your DNS provider pointing to `tunnel.hvym.link`
+3. Configure a CNAME record with your DNS provider pointing to your node's own address, `<your stellar address>.tunnel.hvym.link`
 
 This domain should also be set as the gateway URL in your running Pintheon node settings.
 

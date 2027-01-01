@@ -34,6 +34,6 @@ To point your custom domain to your Warren tunnel, create a CNAME record with yo
 
 | Record Type | Name | Value |
 |-------------|------|-------|
-| CNAME | `mysite.example.com` | `tunnel.hvym.link` |
+| CNAME | `mysite.example.com` | `<your stellar address>.tunnel.hvym.link` |
 
 DNS propagation can take up to 48 hours, though it typically completes within a few minutes to a few hours.
